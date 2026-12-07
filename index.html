@@ -3,8 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fana Academy</title>
-<meta name="description" content="Fana Academy – Buraxılış və Blok imtahanlarına hazırlıq / Подготовка к экзаменам / Exam preparation">
+<title>Fana Academy – Buraxılış və Blok imtahanlarına hazırlıq | Bakı</title>
+<meta name="description" content="Fana Academy, Bakı (Gənclik Mall yaxınlığı): Buraxılış və Blok imtahanlarına hazırlıq, aylıq sınaqlar, kiçik qruplar. Подготовка к экзаменам / Exam preparation.">
+<meta name="theme-color" content="#0a1a3c">
+<meta property="og:title" content="Fana Academy – Buraxılış və Blok imtahanlarına hazırlıq">
+<meta property="og:description" content="Təcrübəli müəllimlər, kiçik qruplar və aylıq sınaq imtahanları. Gənclik Mall yaxınlığı, Bakı. Подготовка к экзаменам · Exam preparation.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Fana Academy">
+<meta property="og:locale" content="az_AZ">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap&subset=cyrillic,latin-ext" rel="stylesheet">
@@ -59,7 +65,30 @@ h2{font-size:clamp(1.6rem,3vw,2.2rem);letter-spacing:-.02em;font-weight:800;marg
 .prog h3{font-size:1.35rem;margin-bottom:10px;color:var(--navy)}
 .prog p{color:var(--mut)}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
-.chips span{background:var(--navy);color:#fff;border-radius:8px;padding:5px 13px;font-size:.85rem;font-weight:700}
+.chips button{font:inherit;cursor:pointer;border:2px solid var(--navy);background:#fff;color:var(--navy);border-radius:8px;padding:4px 13px;font-size:.85rem;font-weight:700;transition:background .2s,color .2s}
+.chips button:hover{background:var(--soft)}
+.chips button[aria-pressed=true]{background:var(--navy);color:#fff}
+.gpanel{margin-top:16px;padding-top:16px;border-top:1px dashed var(--line);display:grid;gap:14px}
+.gpanel small{display:block;margin-bottom:6px;color:var(--mut);font-weight:700}
+.pills{display:flex;gap:8px;flex-wrap:wrap}
+.pills b{background:var(--soft);border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:.88rem;color:var(--navy)}
+.gnote{font-size:.8rem;color:var(--mut)!important}
+.faq{max-width:780px}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;transition:box-shadow .2s,border-color .2s}
+details[open]{border-color:var(--gold);box-shadow:0 8px 20px rgba(10,26,60,.08)}
+summary{cursor:pointer;list-style:none;position:relative;padding:18px 54px 18px 20px;font-weight:700;color:var(--navy)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.6rem;line-height:1;color:var(--gold);transition:transform .25s}
+details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+details p{padding:0 20px 18px;color:var(--mut)}
+.wafab{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3);transition:transform .2s}
+.wafab:hover{transform:scale(1.08)}
+.box .btn{width:100%;margin-top:10px}
+.btn.wa{background:#25d366;color:#062b12}
+.btn.wa:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(37,211,102,.4)}
+.btn.line{background:none;color:var(--mut);padding:10px}
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
 .subj{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;font-weight:700;color:var(--navy);transition:transform .2s,border-color .2s,box-shadow .2s}
 .subj:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 10px 22px rgba(59,108,255,.15)}
 .subj span{flex:none;width:46px;height:46px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem}
@@ -86,6 +115,32 @@ footer nav{margin:0}
 .ok{width:64px;height:64px;border-radius:50%;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:2rem;font-weight:800;margin:0 auto 18px}
 .box h3{color:var(--navy);margin-bottom:8px;font-size:1.3rem}
 .box p{color:var(--mut);margin-bottom:22px}
+.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.g3{grid-template-columns:1fr}}
+.sub{color:var(--mut);margin:-22px 0 32px;max-width:42em}
+.stats{position:relative;z-index:2;margin-top:-40px;padding:0}
+.stats .grid{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 40px rgba(10,26,60,.12);padding:26px;gap:24px}
+.stat b{display:block;font-size:2rem;line-height:1.1;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+.stat b::after{content:"";display:block;width:34px;height:4px;border-radius:2px;background:var(--gold);margin:8px 0 10px}
+.stat span{color:var(--mut);font-size:.92rem;display:block}
+.stats+section{padding-top:72px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:8px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(10,26,60,.1)}
+.card h3{font-size:1.1rem;color:var(--navy)}
+.card p{color:var(--mut);font-size:.95rem}
+.card .ic{width:46px;height:46px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:1.5rem;margin-bottom:4px}
+.mockhead{margin-bottom:20px}
+.mockcta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.navy:hover{background:var(--navy2)}
+.btn.sm{padding:10px 16px;font-size:.9rem;border-radius:10px;text-align:center;flex:1}
+.tcard .num{font-weight:700;color:var(--navy);font-size:.95rem}
+.tcard .badge{display:inline-block;margin-left:6px;background:#fff4d6;color:#8a5b00;border:1px solid var(--gold);border-radius:99px;padding:1px 8px;font-size:.72rem;font-weight:700;vertical-align:middle}
+.tcard .tn{color:var(--mut);font-size:.9rem}.tcard .tn b{color:var(--ink);font-size:1rem}
+.tacts{display:flex;gap:10px;margin-top:auto;padding-top:10px}
+.tnote{margin-top:22px;color:var(--mut);font-size:.9rem}
+.thanks{flex-basis:100%;font-size:.85rem;color:#8d9bc2;border-top:1px solid rgba(255,255,255,.12);padding-top:16px}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -99,6 +154,8 @@ footer nav{margin:0}
     <nav aria-label="Main">
       <a href="#about" data-i="n_about"></a>
       <a href="#programs" data-i="n_prog"></a>
+      <a href="#mock" data-i="n_mock"></a>
+      <a href="#teachers" data-i="n_teach"></a>
       <a href="#subjects" data-i="n_subj"></a>
       <a href="#contact" data-i="n_contact"></a>
     </nav>
@@ -129,6 +186,17 @@ footer nav{margin:0}
   </div>
 </div>
 
+<div class="stats">
+  <div class="wrap">
+    <div class="grid g4">
+      <div class="stat"><b>600+</b><span data-i="st1"></span></div>
+      <div class="stat"><b>DİM</b><span data-i="st2"></span></div>
+      <div class="stat"><b data-i="st3_v"></b><span data-i="st3"></span></div>
+      <div class="stat"><b>10–12</b><span data-i="st4"></span></div>
+    </div>
+  </div>
+</div>
+
 <section id="programs">
   <div class="wrap">
     <h2 data-i="p_title"></h2>
@@ -141,9 +209,41 @@ footer nav{margin:0}
         <h3 data-i="p2_t"></h3>
         <p data-i="p2_d"></p>
         <div class="chips">
-          <span data-i="grp" data-r="I"></span><span data-i="grp" data-r="II"></span><span data-i="grp" data-r="III"></span><span data-i="grp" data-r="IV"></span>
+          <button type="button" data-g="1" data-i="grp" data-r="I"></button><button type="button" data-g="2" data-i="grp" data-r="II"></button><button type="button" data-g="3" data-i="grp" data-r="III"></button><button type="button" data-g="4" data-i="grp" data-r="IV"></button>
         </div>
+        <div class="gpanel" id="gp" aria-live="polite"></div>
       </article>
+    </div>
+  </div>
+</section>
+
+<section id="mock" class="alt">
+  <div class="wrap">
+    <h2 data-i="mk_title"></h2>
+    <p class="sub" data-i="mk_sub"></p>
+    <div class="grid g2 mockhead">
+      <article class="prog"><h3 data-i="mk1_t"></h3><p data-i="mk1_d"></p></article>
+      <article class="prog"><h3 data-i="mk2_t"></h3><p data-i="mk2_d"></p></article>
+    </div>
+    <div class="grid g3">
+      <div class="card"><span class="ic" aria-hidden="true">📝</span><h3 data-i="mk_f_t"></h3><p data-i="mk_f_d"></p></div>
+      <div class="card"><span class="ic" aria-hidden="true">📅</span><h3 data-i="mk_s_t"></h3><p data-i="mk_s_d"></p></div>
+      <div class="card"><span class="ic" aria-hidden="true">📊</span><h3 data-i="mk_a_t"></h3><p data-i="mk_a_d"></p></div>
+    </div>
+    <div class="mockcta">
+      <a class="btn gold" data-wa data-wam="wa_mock" href="https://wa.me/" target="_blank" rel="noopener" data-i="mk_cta"></a>
+      <a class="btn navy" href="#contact" data-i="mk_cta2"></a>
+    </div>
+  </div>
+</section>
+
+<section id="formats">
+  <div class="wrap">
+    <h2 data-i="fm_title"></h2>
+    <div class="grid g3">
+      <div class="card"><span class="ic" aria-hidden="true">🏫</span><h3 data-i="fm1_t"></h3><p data-i="fm1_d"></p></div>
+      <div class="card"><span class="ic" aria-hidden="true">💻</span><h3 data-i="fm2_t"></h3><p data-i="fm2_d"></p></div>
+      <div class="card"><span class="ic" aria-hidden="true">👥</span><h3 data-i="fm3_t"></h3><p data-i="fm3_d"></p></div>
     </div>
   </div>
 </section>
@@ -164,7 +264,16 @@ footer nav{margin:0}
   </div>
 </section>
 
-<section id="about">
+<section id="teachers">
+  <div class="wrap">
+    <h2 data-i="t_title"></h2>
+    <p class="sub" data-i="t_sub"></p>
+    <div class="grid g3" id="tg"></div>
+    <p class="tnote" data-i="t_note"></p>
+  </div>
+</section>
+
+<section id="about" class="alt">
   <div class="wrap">
     <h2 data-i="w_title"></h2>
     <div class="grid g4">
@@ -176,7 +285,17 @@ footer nav{margin:0}
   </div>
 </section>
 
-<section id="contact" class="alt">
+<section id="faq">
+  <div class="wrap faq">
+    <h2 data-i="q_title"></h2>
+    <details><summary data-i="q1"></summary><p data-i="a1"></p></details>
+    <details><summary data-i="q2"></summary><p data-i="a2"></p></details>
+    <details><summary data-i="q3"></summary><p data-i="a3"></p></details>
+    <details><summary data-i="q4"></summary><p data-i="a4"></p></details>
+  </div>
+</section>
+
+<section id="contact">
   <div class="wrap">
     <h2 data-i="c_title"></h2>
     <div class="contact">
@@ -196,9 +315,9 @@ footer nav{margin:0}
         <button class="btn gold" type="submit" data-i="f_send"></button>
       </form>
       <div class="info">
-        <div><small data-i="i_addr"></small><span data-i="i_addr_v"></span></div>
-        <div><small data-i="i_phone"></small><a href="tel:+994000000000">+994 00 000 00 00</a></div>
-        <div><small>WhatsApp</small><a href="https://wa.me/994000000000" target="_blank" rel="noopener">+994 00 000 00 00</a></div>
+        <div><small data-i="i_addr"></small><span data-i="i_addr_v"></span><a href="https://www.google.com/maps?q=40.4027728,49.8552512&z=17&hl=en" target="_blank" rel="noopener" data-i="i_map"></a></div>
+        <div><small data-i="i_phone"></small><a href="tel:+994513000991">+994 51 300 09 91</a></div>
+        <div><small>WhatsApp</small><a data-wa href="https://wa.me/" target="_blank" rel="noopener">+994 51 300 09 91</a></div>
         <div><small>Instagram</small><a href="https://www.instagram.com/fana_academy/" target="_blank" rel="noopener">@fana_academy</a></div>
       </div>
     </div>
@@ -212,18 +331,26 @@ footer nav{margin:0}
     <nav aria-label="Footer">
       <a href="#about" data-i="n_about"></a>
       <a href="#programs" data-i="n_prog"></a>
+      <a href="#mock" data-i="n_mock"></a>
+      <a href="#teachers" data-i="n_teach"></a>
       <a href="#subjects" data-i="n_subj"></a>
       <a href="#contact" data-i="n_contact"></a>
     </nav>
+    <p class="thanks" data-i="ft_thanks"></p>
   </div>
 </footer>
+
+<a class="wafab" data-wa href="https://wa.me/" target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
   <div class="box">
     <div class="ok" aria-hidden="true">✓</div>
     <h3 id="mt"></h3>
     <p data-i="m_text"></p>
-    <button type="button" class="btn gold" id="mc" data-i="m_close"></button>
+    <a class="btn wa" id="mwa" target="_blank" rel="noopener" href="https://wa.me/" data-i="m_wa"></a>
+    <button type="button" class="btn line" id="mc" data-i="m_close"></button>
   </div>
 </div>
 
@@ -231,6 +358,44 @@ footer nav{margin:0}
 (function(){
   // Translation dictionary: key -> [AZ, RU, EN]
   var K={
+    n_mock:["Sınaqlar","Пробные экзамены","Mock exams"],
+    n_teach:["Müəllimlər","Преподаватели","Teachers"],
+    st1:["Yüksək bal hədəfi: 600+ bala hazırlıq","Ориентир на высокий балл: подготовка к 600+","High-score focus: preparation aimed at 600+"],
+    st2:["DİM standartlarına uyğun proqram","Программа по стандартам DİM","DİM-aligned curriculum"],
+    st3_v:["Aylıq","Ежемесячно","Monthly"],
+    st3:["Mütəmadi sınaqlar və irəliləyişin izlənməsi","Регулярные пробники и отслеживание прогресса","Regular mock exams and progress tracking"],
+    st4:["Kiçik qruplar: qrupda ən çox 10–12 şagird","Малые группы: не более 10–12 учеников","Small groups: up to 10–12 students"],
+    mk_title:["Sınaqlar","Пробные экзамены","Mock exams"],
+    mk_sub:["Buraxılış və Blok (I–IV qrup) imtahanları üçün mütəmadi sınaqlar real imtahan şəraitində keçirilir.","Регулярные пробные экзамены к выпускному и блок-экзаменам (группы I–IV) в условиях реального экзамена.","Regular mock exams for the Graduation and Block (Groups I–IV) exams, held in real test conditions."],
+    mk1_t:["Buraxılış İmtahanı sınaqları","Пробники выпускного экзамена","Graduation exam mocks"],
+    mk1_d:["9-cu və 11-ci siniflər üçün buraxılış formatında sınaqlar: test tapşırıqları, vaxt məhdudiyyəti və real imtahan qaydaları.","Пробники в формате выпускного экзамена для 9 и 11 классов: тестовые задания, ограничение по времени и правила реального экзамена.","Mocks in the graduation format for grades 9 and 11: test tasks, time limits and real exam rules."],
+    mk2_t:["Blok İmtahanı sınaqları (I–IV qrup)","Пробники блок-экзамена (группы I–IV)","Block exam mocks (Groups I–IV)"],
+    mk2_d:["Hər qrup üzrə öz fənn tərkibi ilə ayrıca sınaq variantları: I, II, III və IV qrup şagirdləri üçün.","Отдельные варианты с составом предметов для каждой группы: I, II, III и IV.","Separate mock papers with each group's own subject set: Groups I, II, III and IV."],
+    mk_f_t:["DİM formatına uyğun","В формате DİM","DİM-aligned format"],
+    mk_f_d:["Sual sayı, tapşırıq tipləri, vaxt və qiymətləndirmə DİM imtahanının formatına uyğunlaşdırılır.","Количество вопросов, типы заданий, время и оценивание приближены к формату экзамена DİM.","Number of questions, task types, timing and scoring follow the DİM exam format."],
+    mk_s_t:["Cədvəl və tezlik","Расписание и частота","Schedule and frequency"],
+    mk_s_d:["Sınaqlar ayda bir dəfə keçirilir. Tarixlər əvvəlcədən elan olunur və yerlər məhduddur.","Пробники проходят раз в месяц. Даты объявляются заранее, количество мест ограничено.","Mock exams run once a month. Dates are announced in advance and places are limited."],
+    mk_a_t:["Ətraflı nəticə təhlili","Подробный разбор результатов","Detailed result analysis"],
+    mk_a_d:["Hər sınaqdan sonra bal, fənn və mövzu üzrə təhlil, səhvlər üzərində iş və fərdi tövsiyələr.","После каждого пробника: баллы, разбор по предметам и темам, работа над ошибками и индивидуальные рекомендации.","After each mock: score, subject and topic analysis, work on mistakes and personal recommendations."],
+    mk_cta:["Sınağa yer ayır","Забронировать место","Book a spot"],
+    mk_cta2:["Qeydiyyat formasına keç","Перейти к форме записи","Go to registration form"],
+    wa_mock:["Salam! Fana Academy-də sınaq imtahanına yer ayırtmaq istəyirəm.","Здравствуйте! Хочу забронировать место на пробный экзамен в Fana Academy.","Hello! I would like to book a spot for a mock exam at Fana Academy."],
+    fm_title:["Tədris formatları","Форматы обучения","Study formats"],
+    fm1_t:["Əyani","Очно","In-person"],
+    fm1_d:["Gənclik Mall yaxınlığında canlı dərslər və sınaqlar.","Живые занятия и пробники рядом с Gənclik Mall.","Live lessons and mock exams near Gənclik Mall."],
+    fm2_t:["Onlayn","Онлайн","Online"],
+    fm2_d:["Evdən qoşulmaq imkanı: canlı onlayn dərslər və tapşırıqlar.","Возможность заниматься из дома: онлайн-уроки в прямом эфире и задания.","Join from home: live online lessons and assignments."],
+    fm3_t:["Qrup / Fərdi","Группа / Индивидуально","Group / Individual"],
+    fm3_d:["Kiçik qruplarda (ən çox 10–12 şagird) və ya fərdi dərslər; vaxt razılaşma ilə.","В малых группах (до 10–12 учеников) или индивидуально; время по договорённости.","Small groups (up to 10–12 students) or one-to-one lessons; schedule by agreement."],
+    t_title:["Fənlər üzrə müəllimlər","Преподаватели по предметам","Teachers by subject"],
+    t_sub:["Müəllimlə birbaşa əlaqə saxlayın: zəng edin və ya WhatsApp-da yazın.","Свяжитесь с преподавателем напрямую: позвоните или напишите в WhatsApp.","Contact a teacher directly: call or message on WhatsApp."],
+    t_name:["Müəllim: ad tezliklə əlavə olunacaq","Преподаватель: имя будет добавлено","Teacher: name coming soon"],
+    t_call:["Zəng et","Позвонить","Call"],
+    t_ph:["nümunə nömrə","номер-заглушка","placeholder"],
+    t_note:["Fərdi nömrələr əlavə olunanadək zəng və mesajlar akademiyanın əsas xəttinə (+994 51 300 09 91) yönləndirilir.","Пока не добавлены личные номера, звонки и сообщения идут на основную линию академии (+994 51 300 09 91).","Until individual numbers are added, calls and messages go to the academy's main line (+994 51 300 09 91)."],
+    wa_t:["Salam! {s} fənni üzrə məlumat almaq istəyirəm.","Здравствуйте! Хочу узнать о занятиях по предмету: {s}.","Hello! I would like information about {s} classes."],
+    i_map:["Xəritədə aç","Открыть на карте","Open in Maps"],
+    ft_thanks:["Bu sayt müəllimimiz üçün hədiyyədir. Qəlbən təşəkkür edirik! 💙","Этот сайт — подарок для нашего преподавателя. От души благодарим! 💙","This website is a gift for our teacher. Heartfelt thanks! 💙"],
     n_about:["Haqqımızda","О нас","About"],
     n_prog:["Proqramlar","Программы","Programs"],
     n_subj:["Fənlər","Предметы","Subjects"],
@@ -276,14 +441,56 @@ footer nav{margin:0}
     o_blok:["Blok imtahanı: {r} qrup","Блок-экзамен: {r} группа","Block exam: Group {r}"],
     f_send:["Qeydiyyatdan keç","Записаться","Register now"],
     i_addr:["Ünvan","Адрес","Address"],
-    i_addr_v:["Bakı, Azərbaycan (ünvan tezliklə əlavə olunacaq)","Баку, Азербайджан (адрес будет добавлен)","Baku, Azerbaijan (address coming soon)"],
+    i_addr_v:["Gənclik Mall yaxınlığı, Bakı, Azərbaycan","Рядом с Gənclik Mall, Баку, Азербайджан","Near Gənclik Mall, Baku, Azerbaijan"],
     i_phone:["Telefon","Телефон","Phone"],
-    m_text:["Müraciətiniz qəbul edildi. Tezliklə sizinlə əlaqə saxlayacağıq.","Заявка принята. Мы скоро свяжемся с вами.","Your request has been received. We will contact you soon."],
+    m_text:["Müraciətiniz hazırdır. Qeydiyyatı tamamlamaq üçün məlumatları WhatsApp ilə göndərin.","Заявка готова. Чтобы завершить запись, отправьте данные через WhatsApp.","Your request is ready. Send the details via WhatsApp to complete your registration."],
+    m_wa:["WhatsApp ilə göndər","Отправить в WhatsApp","Send via WhatsApp"],
+    wa_msg:["Salam! Fana Academy-yə qeydiyyatdan keçmək istəyirəm.","Здравствуйте! Хочу записаться в Fana Academy.","Hello! I would like to register at Fana Academy."],
+    wa_n:["Ad","Имя","Name"],
+    wa_p:["Telefon","Телефон","Phone"],
+    wa_g:["Proqram","Программа","Program"],
+    sh:["Tarix","История","History"],
+    sb:["Biologiya","Биология","Biology"],
+    sl:["Ədəbiyyat","Литература","Literature"],
+    sub:["{c} altqrupu","Подгруппа {c}","Subgroup {c}"],
+    g_note:["Fənlər DİM qəbul imtahanının ikinci mərhələsindəki (blok) qrup tərkibinə əsaslanır.","Предметы соответствуют составу групп второго этапа (блок) вступительного экзамена DİM.","Subjects follow the group structure of the second stage (block) of the DİM admission exam."],
+    q_title:["Tez-tez verilən suallar","Часто задаваемые вопросы","Frequently asked questions"],
+    q1:["Sınaq imtahanları nə qədər tez-tez keçirilir?","Как часто проводятся пробные экзамены?","How often are mock exams held?"],
+    a1:["Sınaq imtahanları ayda bir dəfə real DİM formatında keçirilir. Hər sınaqdan sonra nəticələr təhlil olunur və şagirdə fərdi tövsiyələr verilir.","Пробные экзамены проводятся раз в месяц в формате реального экзамена DİM. После каждого пробника мы разбираем результаты и даём ученику индивидуальные рекомендации.","Mock exams are held once a month in the real DİM format. After each one we review the results and give every student personal recommendations."],
+    q2:["Pulsuz sınaq dərsi varmı?","Есть ли бесплатное пробное занятие?","Is there a free trial lesson?"],
+    a2:["Bəli, seçdiyiniz fənn üzrə pulsuz sınaq dərsində iştirak edə bilərsiniz. Qeydiyyatdan sonra vaxtı telefon və ya WhatsApp ilə razılaşdırırıq.","Да, вы можете посетить бесплатное пробное занятие по выбранному предмету. После заявки мы согласуем время по телефону или в WhatsApp.","Yes, you can attend a free trial lesson in the subject of your choice. After you register, we agree on a time by phone or WhatsApp."],
+    q3:["Qrupda neçə şagird olur?","Сколько учеников в группе?","How many students are in a group?"],
+    a3:["Qruplarımız kiçikdir: hər qrupda ən çox 10–12 şagird olur ki, müəllim hər kəsə kifayət qədər vaxt ayıra bilsin.","Группы небольшие: не более 10–12 учеников, чтобы преподаватель мог уделить время каждому.","Our groups are small: no more than 10–12 students, so the teacher has enough time for everyone."],
+    q4:["9-cu və 11-ci siniflər üçün hazırlıq varmı?","Есть ли подготовка для 9 и 11 классов?","Do you prepare both 9th and 11th graders?"],
+    a4:["Bəli. 9-cu sinif şagirdləri buraxılış imtahanına, 11-ci sinif şagirdləri isə həm buraxılış, həm də blok imtahanına hazırlaşa bilər.","Да. Ученики 9 класса готовятся к выпускному экзамену, а ученики 11 класса — как к выпускному, так и к блок-экзамену.","Yes. 9th graders prepare for the graduation exam, and 11th graders can prepare for both the graduation and block exams."],
     m_close:["Bağla","Закрыть","Close"],
     m_title:["Təşəkkür edirik, {n}!","Спасибо, {n}!","Thank you, {n}!"],
     ft:["© 2026 Fana Academy. Bütün hüquqlar qorunur.","© 2026 Fana Academy. Все права защищены.","© 2026 Fana Academy. All rights reserved."]
   };
-  var IDX={az:0,ru:1,en:2}, lang='az', who='';
+  var WA_NUMBER='994513000991'; // academy main line: country code + digits, no "+" or spaces
+  var PH='994000000000'; // placeholder marker for teacher numbers
+  // Teachers by subject. Replace each p with the teacher's number and add n:'Name' for the teacher's name (country code + digits, e.g. '994501234567').
+  var TEACHERS=[
+    {k:'s1',i:'➗',p:'994513000991',n:'Faiq Əliyev'},
+    {k:'s2',i:'📖',p:'994000000000'},
+    {k:'s3',i:'💻',p:'994000000000'},
+    {k:'s4',i:'⚛️',p:'994505099679',n:'Arif Qənbərov'},
+    {k:'s5',i:'🧪',p:'994000000000'},
+    {k:'s6',i:'🌍',p:'994000000000'},
+    {k:'sh',i:'🏛️',p:'994000000000'},
+    {k:'sb',i:'🧬',p:'994000000000'},
+    {k:'s8',i:'🔤',p:'994000000000'}
+  ];
+  var IDX={az:0,ru:1,en:2}, lang='az', who='', lead=null, grp='1', saved='az';
+  var ROM={'1':'I','2':'II','3':'III','4':'IV'};
+  // DİM block exam groups: [subgroup code or null, subject keys]
+  var G={
+    '1':[['RK',['s1','s4','s5']],['Rİ',['s1','s4','s3']]],
+    '2':[[null,['s1','s6','sh']]],
+    '3':[['DT',['s2','sh','sl']],['TC',['s2','sh','s6']]],
+    '4':[[null,['sb','s5','s4']]]
+  };
+  try{var sv=localStorage.getItem('fana-lang');if(sv&&IDX.hasOwnProperty(sv)){saved=sv;}}catch(e){}
   var modal=document.getElementById('modal'), mt=document.getElementById('mt');
 
   function tr(key,l){return K[key][IDX[l]];}
@@ -300,10 +507,54 @@ footer nav{margin:0}
     document.querySelectorAll('[data-p]').forEach(function(el){el.placeholder=tr(el.dataset.p,l);});
     document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l);});
     modalTitle();
+    renderGroup();
+    renderTeachers();
+    updateWa();
+  }
+
+  function renderGroup(){
+    document.querySelectorAll('.chips button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.g===grp);});
+    var h='';
+    G[grp].forEach(function(o){
+      h+='<div>'+(o[0]?'<small>'+tr('sub',lang).replace('{c}',o[0])+'</small>':'')+
+        '<div class="pills">'+o[1].map(function(k){return '<b>'+tr(k,lang)+'</b>';}).join('')+'</div></div>';
+    });
+    document.getElementById('gp').innerHTML=h+'<p class="gnote">'+tr('g_note',lang)+'</p>';
+  }
+
+  function fmtNum(d){return '+'+d.slice(0,3)+' '+d.slice(3,5)+' '+d.slice(5,8)+' '+d.slice(8,10)+' '+d.slice(10);}
+  function renderTeachers(){
+    var h='';
+    TEACHERS.forEach(function(t){
+      var ph=(t.p===PH), num=ph?WA_NUMBER:t.p, subj=tr(t.k,lang);
+      var wa='https://wa.me/'+num+'?text='+encodeURIComponent(tr('wa_t',lang).replace('{s}',subj));
+      h+='<article class="card tcard"><span class="ic" aria-hidden="true">'+t.i+'</span><h3>'+subj+'</h3>'+
+        '<p class="tn">'+(t.n?'<b>'+t.n+'</b>':tr('t_name',lang))+'</p>'+
+        '<p class="num">'+fmtNum(t.p)+(ph?'<span class="badge">'+tr('t_ph',lang)+'</span>':'')+'</p>'+
+        '<div class="tacts"><a class="btn navy sm" href="tel:+'+num+'">'+tr('t_call',lang)+'</a>'+
+        '<a class="btn wa sm" href="'+wa+'" target="_blank" rel="noopener">WhatsApp</a></div></article>';
+    });
+    document.getElementById('tg').innerHTML=h;
+  }
+
+  function progLabel(v){return v==='b'?tr('o_b',lang):tr('o_blok',lang).replace('{r}',ROM[v]);}
+  function waUrl(text){return 'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(text);}
+  function updateWa(){
+    document.querySelectorAll('[data-wa]').forEach(function(a){a.href=waUrl(tr(a.dataset.wam||'wa_msg',lang));});
+    if(lead){
+      document.getElementById('mwa').href=waUrl(tr('wa_msg',lang)+'\n'+
+        tr('wa_n',lang)+': '+lead.n+'\n'+tr('wa_p',lang)+': '+lead.p+'\n'+tr('wa_g',lang)+': '+progLabel(lead.g));
+    }
   }
 
   document.querySelectorAll('.lang button').forEach(function(b){
-    b.addEventListener('click',function(){setLang(b.dataset.l);});
+    b.addEventListener('click',function(){
+      setLang(b.dataset.l);
+      try{localStorage.setItem('fana-lang',b.dataset.l);}catch(e){}
+    });
+  });
+  document.querySelectorAll('.chips button').forEach(function(b){
+    b.addEventListener('click',function(){grp=b.dataset.g;renderGroup();});
   });
 
   // Decorative answer sheet in the hero
@@ -323,9 +574,11 @@ footer nav{margin:0}
     e.preventDefault();
     if(!form.checkValidity()){form.reportValidity();return;}
     who=document.getElementById('fn').value.trim();
+    lead={n:who,p:document.getElementById('fp').value.trim(),g:document.getElementById('fs').value};
     modalTitle();
+    updateWa();
     modal.classList.add('open');
-    document.getElementById('mc').focus();
+    document.getElementById('mwa').focus();
     form.reset();
   });
   function closeModal(){modal.classList.remove('open');}
@@ -333,7 +586,27 @@ footer nav{margin:0}
   modal.addEventListener('click',function(e){if(e.target===modal){closeModal();}});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeModal();}});
 
-  setLang('az');
+  // Scroll-reveal (only when IntersectionObserver exists; content is always visible otherwise)
+  if('IntersectionObserver' in window){
+    document.documentElement.classList.add('js');
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting){return;}
+        var el=en.target;
+        el.classList.add('in');
+        io.unobserve(el);
+        setTimeout(function(){el.classList.remove('rv','in');el.style.transitionDelay='';},1000);
+      });
+    },{threshold:0.1});
+    document.querySelectorAll('h2,.prog,.subj,.why,.card,.stat,details,form,.info').forEach(function(el){
+      var i=Array.prototype.indexOf.call(el.parentNode.children,el);
+      el.classList.add('rv');
+      el.style.transitionDelay=(i%4)*70+'ms';
+      io.observe(el);
+    });
+  }
+
+  setLang(saved);
 })();
 </script>
 </body>
